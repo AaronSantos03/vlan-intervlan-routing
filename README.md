@@ -35,21 +35,27 @@ SW1 Gi0/1 (trunk) connects to R1 Gi0/0/0.
 ## Verification
 
 **VLANs and port assignments**
+
 ![show vlan brief](screenshots/02-show-vlan-brief.png)
 
 **Trunk status (Gi0/1 trunking, VLANs 1/10/20/30 forwarding)**
+
 ![show interfaces trunk](screenshots/03-show-interfaces-trunk.png)
 
 **Switch interface status**
+
 ![SW1 interfaces](screenshots/04-sw1-show-ip-interface-brief.png)
 
 **Router subinterfaces up/up**
+
 ![R1 interfaces](screenshots/04b-r1-show-ip-interface-brief.png)
 
 **PC0 (VLAN 10) pings its VLAN 30 gateway**
+
 ![ping gateway](screenshots/05-ping-pc0-to-vlan30-gateway.png)
 
 **PC0 (VLAN 10) pings PC2 (VLAN 30)**
+
 ![ping PC2](screenshots/06-ping-pc0-to-pc2.png)
 
 The first request times out while ARP resolves, then replies succeed. TTL=127 shows the packet crossed one router hop.
